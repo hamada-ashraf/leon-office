@@ -60,10 +60,17 @@
   .stamp{text-align:center;color:#8fa2bd;font-size:10.5px;padding:6px 12px calc(16px + env(safe-area-inset-bottom))}
   .note{text-align:center;color:#8fa2bd;font-size:11.5px;padding:18px 16px 24px}
   .hide{display:none !important}
+  /* phone-first: on a wide screen keep a phone-width column instead of a giant clip */
+  @media (min-width:600px){
+    body{background:#070f1b}
+    #wrap{max-width:430px;margin:0 auto;background:var(--navy);min-height:100vh;
+          box-shadow:0 0 60px rgba(0,0,0,.6)}
+  }
 </style>
 </head>
 <body>
 
+<div id="wrap">
 <div class="hero" id="hero">
   <video id="v" src="office-9x16.mp4" poster="poster-9x16.jpg"
          muted autoplay loop playsinline webkit-playsinline preload="auto"></video>
@@ -75,6 +82,7 @@
 
 <main class="list" id="list"></main>
 <div class="stamp" id="stamp"></div>
+</div>
 
 <script>
 (function(){
