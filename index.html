@@ -98,6 +98,10 @@
   ];
   var IDLE="مفيش شغل النهاردة";
 
+  /* stamped automatically at deploy with the time activities.json last changed,
+     so the footer can never show an old hour */
+  var DATA_UPDATED = "2026-12-17T17:41:36+02:00";
+
   var listEl=document.getElementById("list");
   var stampEl=document.getElementById("stamp");
   var video=document.getElementById("v");
@@ -153,7 +157,7 @@
     listEl.textContent="";
     listEl.appendChild(frag);
 
-    var iso=data&&data.updated;
+    var iso=DATA_UPDATED||(data&&data.updated);
     if(iso){
       var t=cairoTime(iso), day=cairoDay(iso), today=cairoDay(new Date().toISOString());
       var label="آخر تحديث: "+(day&&day===today?"النهاردة":day)+" "+t;
