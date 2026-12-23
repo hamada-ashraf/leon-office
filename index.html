@@ -1,184 +1,184 @@
-<!doctype html>
-<html lang="ar" dir="rtl">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#080f1c">
-<meta name="color-scheme" content="dark">
-<link rel="icon" href="data:,">
-<title>ليون فيوجن — حالة الفريق</title>
-<style>
-  :root{
-    --gold:#c9a24a;
-    --gold-soft:#e6c882;
-    --bg:#080f1c;
-    --card:#0d1728;
-    --line:rgba(201,162,74,.20);
-    --ink:#eef2f8;
-    --dim:#8fa2bd;
-  }
-  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-  html,body{margin:0;background:var(--bg);color:var(--ink)}
-  body{
-    font-family:system-ui,-apple-system,"Segoe UI",Tahoma,"Noto Kufi Arabic",Arial,sans-serif;
-    -webkit-text-size-adjust:100%;
-    min-height:100%;
-    display:flex;
-    justify-content:center;
-  }
-  .page{
-    width:100%;max-width:520px;
-    min-height:100vh;min-height:100dvh;
-    padding:calc(20px + env(safe-area-inset-top)) 18px calc(18px + env(safe-area-inset-bottom));
-    display:flex;flex-direction:column;
-  }
 
-  /* ---------- header ---------- */
-  header{text-align:center;padding-bottom:14px}
-  .brand{
-    margin:0;
-    font-size:24px;font-weight:700;line-height:1.2;
-    color:var(--gold-soft);
-    letter-spacing:.04em;
-  }
-  .sub{
-    margin:5px 0 0;
-    font-size:12px;line-height:1.4;color:var(--dim);letter-spacing:.06em;
-  }
-  .rule{
-    height:1px;margin:12px auto 0;width:56px;
-    background:linear-gradient(to left,rgba(201,162,74,0),var(--gold),rgba(201,162,74,0));
-    opacity:.75;
-  }
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ليون فيوجن — حالة الفريق 
+ 
+ :root{
+ --gold:#c9a24a;
+ --gold-soft:#e6c882;
+ --bg:#080f1c;
+ --card:#0d1728;
+ --line:rgba(201,162,74,.20);
+ --ink:#eef2f8;
+ --dim:#8fa2bd;
+ }
+ *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+ html,body{margin:0;background:var(--bg);color:var(--ink)}
+ body{
+ font-family:system-ui,-apple-system,"Segoe UI",Tahoma,"Noto Kufi Arabic",Arial,sans-serif;
+ -webkit-text-size-adjust:100%;
+ min-height:100%;
+ display:flex;
+ justify-content:center;
+ }
+ .page{
+ width:100%;max-width:520px;
+ min-height:100vh;min-height:100dvh;
+ padding:calc(20px + env(safe-area-inset-top)) 18px calc(18px + env(safe-area-inset-bottom));
+ display:flex;flex-direction:column;
+ }
 
-  /* ---------- the six lines ---------- */
-  .list{display:flex;flex-direction:column;gap:9px}
-  .row{
-    position:relative;
-    background:var(--card);
-    border:1px solid var(--line);
-    border-radius:13px;
-    padding:11px 16px 12px;
-    overflow:hidden;
-  }
-  .row::before{
-    content:"";position:absolute;inset-inline-start:0;top:0;bottom:0;width:3px;
-    background:var(--gold);opacity:.9;
-  }
-  .row .head{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
-  .row .nm{font-size:17px;font-weight:700;line-height:1.25;color:var(--gold-soft)}
-  .row .rl{font-size:12px;line-height:1.25;color:var(--dim)}
-  .row .ac{margin:4px 0 0;font-size:14px;line-height:1.5;color:#e9eff8}
+ /* ---------- header ---------- */
+ header{text-align:center;padding-bottom:14px}
+ .brand{
+ margin:0;
+ font-size:24px;font-weight:700;line-height:1.2;
+ color:var(--gold-soft);
+ letter-spacing:.04em;
+ }
+ .sub{
+ margin:5px 0 0;
+ font-size:12px;line-height:1.4;color:var(--dim);letter-spacing:.06em;
+ }
+ .rule{
+ height:1px;margin:12px auto 0;width:56px;
+ background:linear-gradient(to left,rgba(201,162,74,0),var(--gold),rgba(201,162,74,0));
+ opacity:.75;
+ }
 
-  .row.idle{background:rgba(13,23,40,.62);border-color:rgba(143,162,189,.16)}
-  .row.idle::before{background:#43536b;opacity:.85}
-  .row.idle .nm{color:#b9c6d8}
-  .row.idle .ac{color:#7f8ea6}
+ /* ---------- the six lines ---------- */
+ .list{display:flex;flex-direction:column;gap:9px}
+ .row{
+ position:relative;
+ background:var(--card);
+ border:1px solid var(--line);
+ border-radius:13px;
+ padding:11px 16px 12px;
+ overflow:hidden;
+ }
+ .row::before{
+ content:"";position:absolute;inset-inline-start:0;top:0;bottom:0;width:3px;
+ background:var(--gold);opacity:.9;
+ }
+ .row .head{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+ .row .nm{font-size:17px;font-weight:700;line-height:1.25;color:var(--gold-soft)}
+ .row .rl{font-size:12px;line-height:1.25;color:var(--dim)}
+ .row .ac{margin:4px 0 0;font-size:14px;line-height:1.5;color:#e9eff8}
 
-  /* ---------- footer ---------- */
-  footer{margin-top:auto;padding-top:12px;text-align:center}
-  .stamp{
-    display:inline-block;
-    font-size:11.5px;color:#9aabc4;
-    border:1px solid var(--line);border-radius:999px;
-    padding:6px 14px;
-    background:rgba(13,23,40,.6);
-  }
-  .note{margin:0;padding:26px 6px;text-align:center;font-size:13px;color:var(--dim);line-height:1.6}
-</style>
-</head>
-<body>
-<div class="page">
-  <header>
-    <h1 class="brand">ليون فيوجن</h1>
-    <p class="sub">حالة الفريق النهاردة</p>
-    <div class="rule"></div>
-  </header>
+ .row.idle{background:rgba(13,23,40,.62);border-color:rgba(143,162,189,.16)}
+ .row.idle::before{background:#43536b;opacity:.85}
+ .row.idle .nm{color:#b9c6d8}
+ .row.idle .ac{color:#7f8ea6}
 
-  <main class="list" id="list"></main>
+ /* ---------- footer ---------- */
+ footer{margin-top:auto;padding-top:12px;text-align:center}
+ .stamp{
+ display:inline-block;
+ font-size:11.5px;color:#9aabc4;
+ border:1px solid var(--line);border-radius:999px;
+ padding:6px 14px;
+ background:rgba(13,23,40,.6);
+ }
+ .note{margin:0;padding:26px 6px;text-align:center;font-size:13px;color:var(--dim);line-height:1.6}
+ 
+ 
+ 
+ 
+ 
+ ليون فيوجن 
+ حالة الفريق النهاردة 
+ 
+ 
 
-  <footer><span class="stamp" id="stamp"></span></footer>
-</div>
+ 
 
-<script>
+ 
+ 
+
+ 
 (function(){
-  "use strict";
+ "use strict";
 
-  var CAST=[
-    {id:"kareem",name:"كريم",role:"تيم ليدر"},
-    {id:"mariam",name:"مريم",role:"المحتوى"},
-    {id:"ziad",  name:"زياد",role:"الفيديو والكارتون"},
-    {id:"nour",  name:"نور", role:"النمو والنشر"},
-    {id:"omar",  name:"عمر", role:"العملاء"},
-    {id:"salma", name:"سلمى",role:"الردود"}
-  ];
-  var IDLE="مفيش شغل النهاردة";
+ var CAST=[
+ {id:"kareem",name:"كريم",role:"تيم ليدر"},
+ {id:"mariam",name:"مريم",role:"المحتوى"},
+ {id:"ziad", name:"زياد",role:"الفيديو والكارتون"},
+ {id:"nour", name:"نور", role:"النمو والنشر"},
+ {id:"omar", name:"عمر", role:"العملاء"},
+ {id:"salma", name:"سلمى",role:"الردود"}
+ ];
+ var IDLE="مفيش شغل النهاردة";
 
-  /* stamped at deploy with the real time activities.json last changed */
-  var DATA_UPDATED = "2026-12-22T17:31:52+02:00";
+ /* stamped at deploy with the real time activities.json last changed */
+ var DATA_UPDATED = "2026-12-23T17:32:31+02:00";
 
-  var listEl=document.getElementById("list");
-  var stampEl=document.getElementById("stamp");
+ var listEl=document.getElementById("list");
+ var stampEl=document.getElementById("stamp");
 
-  function stampText(iso){
-    if(!iso) return "";
-    var d=new Date(iso);
-    if(isNaN(d.getTime())) return "";
-    try{
-      var f={timeZone:"Africa/Cairo"};
-      var t=new Intl.DateTimeFormat("ar-EG-u-nu-latn",
-        {timeZone:"Africa/Cairo",hour:"2-digit",minute:"2-digit",hour12:false}).format(d);
-      var df={timeZone:"Africa/Cairo",year:"numeric",month:"2-digit",day:"2-digit"};
-      var day=new Intl.DateTimeFormat("ar-EG-u-nu-latn",df).format(d);
-      var today=new Intl.DateTimeFormat("ar-EG-u-nu-latn",df).format(new Date());
-      return "آخر تحديث: "+(day===today?"النهاردة":day)+" "+t;
-    }catch(e){ return ""; }
-  }
+ function stampText(iso){
+ if(!iso) return "";
+ var d=new Date(iso);
+ if(isNaN(d.getTime())) return "";
+ try{
+ var f={timeZone:"Africa/Cairo"};
+ var t=new Intl.DateTimeFormat("ar-EG-u-nu-latn",
+ {timeZone:"Africa/Cairo",hour:"2-digit",minute:"2-digit",hour12:false}).format(d);
+ var df={timeZone:"Africa/Cairo",year:"numeric",month:"2-digit",day:"2-digit"};
+ var day=new Intl.DateTimeFormat("ar-EG-u-nu-latn",df).format(d);
+ var today=new Intl.DateTimeFormat("ar-EG-u-nu-latn",df).format(new Date());
+ return "آخر تحديث: "+(day===today?"النهاردة":day)+" "+t;
+ }catch(e){ return ""; }
+ }
 
-  function render(data){
-    var team=(data&&data.team)||{};
-    var frag=document.createDocumentFragment();
+ function render(data){
+ var team=(data&&data.team)||{};
+ var frag=document.createDocumentFragment();
 
-    CAST.forEach(function(p){
-      var act=team[p.id];
-      var idle=!act;
+ CAST.forEach(function(p){
+ var act=team[p.id];
+ var idle=!act;
 
-      var row=document.createElement("section");
-      row.className="row"+(idle?" idle":"");
+ var row=document.createElement("section");
+ row.className="row"+(idle?" idle":"");
 
-      var head=document.createElement("div"); head.className="head";
-      var nm=document.createElement("span"); nm.className="nm"; nm.textContent=p.name;
-      var rl=document.createElement("span"); rl.className="rl"; rl.textContent=p.role;
-      head.appendChild(nm); head.appendChild(rl);
+ var head=document.createElement("div"); head.className="head";
+ var nm=document.createElement("span"); nm.className="nm"; nm.textContent=p.name;
+ var rl=document.createElement("span"); rl.className="rl"; rl.textContent=p.role;
+ head.appendChild(nm); head.appendChild(rl);
 
-      var ac=document.createElement("p"); ac.className="ac";
-      ac.textContent=idle?IDLE:String(act);
+ var ac=document.createElement("p"); ac.className="ac";
+ ac.textContent=idle?IDLE:String(act);
 
-      row.appendChild(head); row.appendChild(ac);
-      frag.appendChild(row);
-    });
+ row.appendChild(head); row.appendChild(ac);
+ frag.appendChild(row);
+ });
 
-    listEl.textContent="";
-    listEl.appendChild(frag);
+ listEl.textContent="";
+ listEl.appendChild(frag);
 
-    var iso=DATA_UPDATED||(data&&data.updated);
-    var s=stampText(iso);
-    stampEl.textContent=s;
-    stampEl.style.display=s?"inline-block":"none";
-  }
+ var iso=DATA_UPDATED||(data&&data.updated);
+ var s=stampText(iso);
+ stampEl.textContent=s;
+ stampEl.style.display=s?"inline-block":"none";
+ }
 
-  function fail(){
-    listEl.textContent="";
-    var p=document.createElement("p"); p.className="note";
-    p.textContent="مش قادر أحمّل حالة الفريق دلوقتي. جرّب تحديث الصفحة بعد شوية.";
-    listEl.appendChild(p);
-  }
+ function fail(){
+ listEl.textContent="";
+ var p=document.createElement("p"); p.className="note";
+ p.textContent="مش قادر أحمّل حالة الفريق دلوقتي. جرّب تحديث الصفحة بعد شوية.";
+ listEl.appendChild(p);
+ }
 
-  fetch("activities.json?t="+Date.now(),{cache:"no-store"})
-    .then(function(r){ if(!r.ok) throw new Error("http "+r.status); return r.json(); })
-    .then(render)
-    .catch(fail);
+ fetch("activities.json?t="+Date.now(),{cache:"no-store"})
+ .then(function(r){ if(!r.ok) throw new Error("http "+r.status); return r.json(); })
+ .then(render)
+ .catch(fail);
 })();
-</script>
-</body>
-</html>
+ 
+ 
+ 
